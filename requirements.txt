@@ -1,0 +1,13 @@
+numpy>=1.24
+scipy>=1.10          # verification only
+sympy>=1.12          # symbolic derivative for Newton
+matplotlib>=3.7
+pandas>=2.0
+pillow>=10.0
+streamlit>=1.39
+pytest>=7.0
+google-genai>=1.0    # Gemini (default AI provider)
+openai>=1.40         # optional provider
+# optional offline mode:
+# pytesseract>=0.3.10
+# faster-whisper>=1.0

@@ -1,0 +1,172 @@
+{
+  "E1": [
+    {
+      "method": "Bisection",
+      "iterations": 40,
+      "root": 1.5213797068054191,
+      "abs error": 8.515410598874951e-13,
+      "observed order": 0.24
+    },
+    {
+      "method": "False position",
+      "iterations": 23,
+      "root": 1.521379706804282,
+      "abs error": 2.8554936193359026e-13,
+      "observed order": 1.0
+    },
+    {
+      "method": "Secant",
+      "iterations": 8,
+      "root": 1.5213797068045676,
+      "abs error": 0.0,
+      "observed order": 1.61
+    },
+    {
+      "method": "Newton (x0=1.5)",
+      "iterations": 4,
+      "root": 1.5213797068045676,
+      "abs error": 0.0,
+      "observed order": 2.0
+    }
+  ],
+  "E2": {
+    "trap order": 1.9990022311901727,
+    "simpson order": 3.989427700321901
+  },
+  "E3": {
+    "Euler": 0.943782140244636,
+    "Heun": 1.9487288489590204,
+    "RK4": 3.9437872999163117
+  },
+  "E4": {
+    "jacobi iterations": 29,
+    "gauss-seidel iterations": 12
+  },
+  "E5": {
+    "sizes": [
+      10,
+      20,
+      40,
+      80,
+      120
+    ],
+    "times": [
+      0.00023326199993789487,
+      0.0006917880000401055,
+      0.0026792509999040703,
+      0.014717414999950051,
+      0.060133327000016834
+    ],
+    "max residual": 1.1102230246251565e-15
+  },
+  "E6": [
+    {
+      "input": "printed_simpson.png",
+      "channel": "image (Tesseract OCR)",
+      "recognized text": "2 | Evaluate [,x? dx |  | using Simpson's 1/3 rule with n = 4",
+      "method ok": true,
+      "solvable without edits": false,
+      "correct answer without edits": false,
+      "problems": "function / expression; a (left end); b (right end)"
+    },
+    {
+      "input": "printed_bisection.png",
+      "channel": "image (Tesseract OCR)",
+      "recognized text": "Find a root of f(x) =x?-x-2 |  | on [1, 2] by bisection, tol = 0.001",
+      "method ok": true,
+      "solvable without edits": false,
+      "correct answer without edits": false,
+      "problems": "Expression error: Syntax error in 'x?-x-2'"
+    },
+    {
+      "input": "printed_gauss.png",
+      "channel": "image (Tesseract OCR)",
+      "recognized text": "Solve by Gaussian elimination: | 2x+y-z=8 | \u2014-3x-yt2z=-11 |  | \u20142x+yt+2z=-3",
+      "method ok": true,
+      "solvable without edits": true,
+      "correct answer without edits": false,
+      "problems": ""
+    },
+    {
+      "input": "printed_rk4.png",
+      "channel": "image (Tesseract OCR)",
+      "recognized text": "Use RK4 to solve y\u2019=x+y, y(0)=1 |  | with h = 0.1, find y(1)",
+      "method ok": true,
+      "solvable without edits": true,
+      "correct answer without edits": true,
+      "problems": ""
+    },
+    {
+      "input": "handwritten_trapezoid.png",
+      "channel": "image (Tesseract OCR)",
+      "recognized text": "Integral of x2 From 0 to 2 | trapezoidal rule, n = \u00a5",
+      "method ok": true,
+      "solvable without edits": false,
+      "correct answer without edits": false,
+      "problems": "n (number of subintervals)"
+    },
+    {
+      "input": "handwritten_newton.png",
+      "channel": "image (Tesseract OCR)",
+      "recognized text": "Newton'e method | Fx) = x2 - 2, x0=7 | tol = 0.0007",
+      "method ok": true,
+      "solvable without edits": false,
+      "correct answer without edits": false,
+      "problems": "Expression error: Unknown symbol 'tol'"
+    },
+    {
+      "input": "voice_bisection.wav",
+      "channel": "voice (transcript -> parser)",
+      "recognized text": "Use bisection for x cubed minus x minus two, between one and two, tolerance 0.001.",
+      "method ok": true,
+      "solvable without edits": true,
+      "correct answer without edits": true,
+      "problems": ""
+    },
+    {
+      "input": "voice_newton.wav",
+      "channel": "voice (transcript -> parser)",
+      "recognized text": "Use Newton's method for x squared minus two, starting at one.",
+      "method ok": true,
+      "solvable without edits": true,
+      "correct answer without edits": true,
+      "problems": ""
+    },
+    {
+      "input": "voice_simpson.wav",
+      "channel": "voice (transcript -> parser)",
+      "recognized text": "Simpson one third rule for x squared from zero to two with four subintervals.",
+      "method ok": true,
+      "solvable without edits": true,
+      "correct answer without edits": true,
+      "problems": ""
+    },
+    {
+      "input": "voice_ambiguous.wav",
+      "channel": "voice (transcript -> parser)",
+      "recognized text": "Use bisection for x two minus three between one and two.",
+      "method ok": true,
+      "solvable without edits": false,
+      "correct answer without edits": false,
+      "problems": "Heard 'x two': did you mean x^2 or 2*x? Please check the expression.; Expression problem: "
+    },
+    {
+      "input": "voice_unsupported.wav",
+      "channel": "voice (transcript -> parser)",
+      "recognized text": "What is the weather like in Jeddah today?",
+      "method ok": true,
+      "solvable without edits": false,
+      "correct answer without edits": false,
+      "problems": "Unsupported or unrecognized exercise: no numerical method could be identified. Please choo"
+    },
+    {
+      "input": "(STT error) 'ex' for x",
+      "channel": "voice (transcript -> parser)",
+      "recognized text": "Use bisection for ex cubed minus ex minus two between one and two",
+      "method ok": true,
+      "solvable without edits": true,
+      "correct answer without edits": true,
+      "problems": "'ex' was read as the variable x."
+    }
+  ]
+}

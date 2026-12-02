@@ -1,0 +1,13 @@
+input,channel,recognized text,method ok,solvable without edits,correct answer without edits,problems
+printed_simpson.png,image (Tesseract OCR),"2 | Evaluate [,x? dx |  | using Simpson's 1/3 rule with n = 4",True,False,False,function / expression; a (left end); b (right end)
+printed_bisection.png,image (Tesseract OCR),"Find a root of f(x) =x?-x-2 |  | on [1, 2] by bisection, tol = 0.001",True,False,False,Expression error: Syntax error in 'x?-x-2'
+printed_gauss.png,image (Tesseract OCR),Solve by Gaussian elimination: | 2x+y-z=8 | —-3x-yt2z=-11 |  | —2x+yt+2z=-3,True,True,False,
+printed_rk4.png,image (Tesseract OCR),"Use RK4 to solve y’=x+y, y(0)=1 |  | with h = 0.1, find y(1)",True,True,True,
+handwritten_trapezoid.png,image (Tesseract OCR),"Integral of x2 From 0 to 2 | trapezoidal rule, n = ¥",True,False,False,n (number of subintervals)
+handwritten_newton.png,image (Tesseract OCR),"Newton'e method | Fx) = x2 - 2, x0=7 | tol = 0.0007",True,False,False,Expression error: Unknown symbol 'tol'
+voice_bisection.wav,voice (transcript -> parser),"Use bisection for x cubed minus x minus two, between one and two, tolerance 0.001.",True,True,True,
+voice_newton.wav,voice (transcript -> parser),"Use Newton's method for x squared minus two, starting at one.",True,True,True,
+voice_simpson.wav,voice (transcript -> parser),Simpson one third rule for x squared from zero to two with four subintervals.,True,True,True,
+voice_ambiguous.wav,voice (transcript -> parser),Use bisection for x two minus three between one and two.,True,False,False,Heard 'x two': did you mean x^2 or 2*x? Please check the expression.; Expression problem: 
+voice_unsupported.wav,voice (transcript -> parser),What is the weather like in Jeddah today?,True,False,False,Unsupported or unrecognized exercise: no numerical method could be identified. Please choo
+(STT error) 'ex' for x,voice (transcript -> parser),Use bisection for ex cubed minus ex minus two between one and two,True,True,True,'ex' was read as the variable x.
